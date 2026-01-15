@@ -1,0 +1,9 @@
+layout → size → spacing → text → color → interaction
+
+container rule:
+
+One main container
+Consistent max width
+Side padding always
+Backgrounds full width, content contained
+Height is automatic
